@@ -1,0 +1,31 @@
+{
+  "abstract": "We construct a quantum low-density parity-check code family from a length-$512$ Calderbank--Shor--Steane base matrix pair. The base pair is permutation-equivalent to the known SPC(3) product CSS code, and the present affine-coset description gives a direct proof that both Tanner graphs are $(3,8)$-regular with girth $8$. The base code has parameters $[[512,174,8]]$. We then apply circulant permutation matrix (CPM) lifts. The main decoding experiment uses the CPM-lifted code with lift factor $P=32$, which has parameters $[[16384,4142,32]]$, under the code-capacity depolarizing model. A computer-assisted exhaustive search excludes nontrivial logical representatives of weight below $32$ on both sides. Together with explicit weight-$32$ non-stabilizer logical representatives, this establishes $d_X=d_Z=32$ for the fixed experimental code. A belief-propagation decoder with post-processing achieved frame error rate about $10^{-8}$ at $p=0.085$; an independently observed logical residual had weight $40$.",
+  "arxiv_id": "2604.20838",
+  "arxiv_version": "v5",
+  "authors": [
+    "Koki Okada",
+    "Kenta Kasai"
+  ],
+  "categories": [
+    "quant-ph"
+  ],
+  "extraction_hash": "acbfc3bb9bfc014f6b4c066e08d19761212b2f468a9a1a3ab27af25c60ab7baa",
+  "last_processed_at": "2026-12-01T01:38:05.593259+00:00",
+  "links": {
+    "abs_url": "https://arxiv.org/abs/2604.20838v5",
+    "code_repo_urls": [],
+    "doi": null,
+    "pdf_url": "https://arxiv.org/pdf/2604.20838v5"
+  },
+  "primary_category": "quant-ph",
+  "source_hash": "8f6239fdc25005d2b785f31f9c37e06cc4512ed373b584fbea5acef01de61d24",
+  "submitted_date": "2026-04-22",
+  "tags": [
+    "decoder",
+    "decoding",
+    "quant-ph",
+    "relevance:maybe"
+  ],
+  "title": "High-Girth Regular Quantum LDPC Codes from Affine-Coset Structures",
+  "updated_date": "2026-11-27"
+}

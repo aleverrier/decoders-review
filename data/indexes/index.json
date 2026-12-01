@@ -1,5 +1,122 @@
 [
   {
+    "abstract": "We construct a quantum low-density parity-check code family from a length-$512$ Calderbank--Shor--Steane base matrix pair. The base pair is permutation-equivalent to the known SPC(3) product CSS code, and the present affine-coset description gives a direct proof that both Tanner graphs are $(3,8)$-regular with girth $8$. The base code has parameters $[[512,174,8]]$. We then apply circulant permutation matrix (CPM) lifts. The main decoding experiment uses the CPM-lifted code with lift factor $P=32$, which has parameters $[[16384,4142,32]]$, under the code-capacity depolarizing model. A computer-assisted exhaustive search excludes nontrivial logical representatives of weight below $32$ on both sides. Together with explicit weight-$32$ non-stabilizer logical representatives, this establishes $d_X=d_Z=32$ for the fixed experimental code. A belief-propagation decoder with post-processing achieved frame error rate about $10^{-8}$ at $p=0.085$; an independently observed logical residual had weight $40$.",
+    "arxiv_id": "2604.20838",
+    "arxiv_version": "v5",
+    "authors": [
+      "Koki Okada",
+      "Kenta Kasai"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "decoder": {
+      "algorithm_outline": [],
+      "complexity_claims": [],
+      "decoder_family": null,
+      "high_level_description": "Unknown / not specified from available text.",
+      "implementation_notes": [],
+      "key_ideas": [],
+      "name": null
+    },
+    "extraction_hash": "acbfc3bb9bfc014f6b4c066e08d19761212b2f468a9a1a3ab27af25c60ab7baa",
+    "last_processed_at": "2026-12-01T01:38:05.593259+00:00",
+    "links": {
+      "abs_url": "https://arxiv.org/abs/2604.20838v5",
+      "code_repo_urls": [],
+      "doi": null,
+      "pdf_url": "https://arxiv.org/pdf/2604.20838v5"
+    },
+    "missing_fields": [
+      "decoder.name",
+      "decoder.algorithm_outline",
+      "decoder.complexity_claims",
+      "performance_claims.thresholds",
+      "performance_claims.runtime_scaling_claims",
+      "simulations",
+      "links.code_repo_urls"
+    ],
+    "primary_category": "quant-ph",
+    "relevance": {
+      "confidence": 0.35,
+      "label": "maybe",
+      "matched_keywords": [
+        "decoder",
+        "decoding"
+      ],
+      "rationale": "Fallback extraction from abstract only (OpenAI key unavailable)."
+    },
+    "source_hash": "8f6239fdc25005d2b785f31f9c37e06cc4512ed373b584fbea5acef01de61d24",
+    "submitted_date": "2026-04-22",
+    "tags": [
+      "decoder",
+      "decoding",
+      "quant-ph",
+      "relevance:maybe"
+    ],
+    "title": "High-Girth Regular Quantum LDPC Codes from Affine-Coset Structures",
+    "updated_date": "2026-11-27"
+  },
+  {
+    "abstract": "With one syndrome readout inverted, small-set-flip (SSF) can turn two correctable data faults into a logical $X$ error. The data then pass every ideal $Z$ check, yet the misread check can remain lit in the decoder's final record. We bound this probability for one noisy extraction round followed by an ideal terminal data measurement. Compatible connected histories determine the global flip sequence, including ties and stopping. For regular $(3,4)$ and $(17,18)$ hypergraph products, the resulting expansion gives a uniform cost bound of $\\exp[O(\\sqrt n)]$ times polynomial factors at fixed positive data rate in the certified region. On 225 qubits at independent data and readout fault rates $(p,q)=(10^{-6},10^{-4})$, the silent-failure probability lies in $[3.240,3.274]\\cdot10^{-14}$, with over $98\\%$ from two data faults and one wrong readout. Our sector counts bound the risk per round retained by Lee et al.'s cluster score below $1.69\\cdot10^{-25}$. The SSF flag uses only the decoder's record of a flip and a nonzero final syndrome. On any binary CSS code, if each flip updates the record by its syndrome and strictly lowers the recorded weight, the flag catches every silent failure with a misrecorded input syndrome and data-error weight below the logical $X$ distance. Independent wire and check contributions give the exact joint law of final $X$ errors and readouts in our extraction model. On 225 qubits with variable--variable gates first at $(r_c,r_m)=(2\\cdot10^{-7},10^{-5})$, the flag cuts silent risk per retained round at least $257$-fold relative to keeping all rounds. Lee et al.'s additional BP+LSD pass retains more rounds at lower risk there (joint stratified coverage above $98.54\\%$).",
+    "arxiv_id": "2611.35502",
+    "arxiv_version": "v1",
+    "authors": [
+      "Vicenzo Scavino Alfaro"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "decoder": {
+      "algorithm_outline": [],
+      "complexity_claims": [],
+      "decoder_family": null,
+      "high_level_description": "Unknown / not specified from available text.",
+      "implementation_notes": [],
+      "key_ideas": [],
+      "name": null
+    },
+    "extraction_hash": "a000bbfd3bb457af8e4ab6accb5b017ef401dc3e7fa0619a35ecacf3ac52398f",
+    "last_processed_at": "2026-12-01T01:38:05.597793+00:00",
+    "links": {
+      "abs_url": "https://arxiv.org/abs/2611.35502v1",
+      "code_repo_urls": [],
+      "doi": null,
+      "pdf_url": "https://arxiv.org/pdf/2611.35502v1"
+    },
+    "missing_fields": [
+      "decoder.name",
+      "decoder.algorithm_outline",
+      "decoder.complexity_claims",
+      "performance_claims.thresholds",
+      "performance_claims.runtime_scaling_claims",
+      "simulations",
+      "links.code_repo_urls"
+    ],
+    "primary_category": "quant-ph",
+    "relevance": {
+      "confidence": 0.35,
+      "label": "maybe",
+      "matched_keywords": [
+        "decoder",
+        "small-set-flip",
+        "hypergraph product"
+      ],
+      "rationale": "Fallback extraction from abstract only (OpenAI key unavailable)."
+    },
+    "source_hash": "3a4197816b2a71bb228c542da0659327228fbca13eb2e579a08f9df293ab98df",
+    "submitted_date": "2026-11-26",
+    "tags": [
+      "decoder",
+      "hypergraph product",
+      "quant-ph",
+      "relevance:maybe",
+      "small-set-flip"
+    ],
+    "title": "Certified estimates of silent logical failure after one noisy round of small-set-flip decoding",
+    "updated_date": "2026-11-26"
+  },
+  {
     "abstract": "Quantum computation entails robustness engineering: a noisy quantum state is measured continuously, and a classical algorithm (the decoder) must infer corrections that reliably remove the noise, fast enough to keep up. We write several published belief-propagation (BP) decoders for quantum low-density parity-check (qLDPC) codes in a Domain-Specific Language (DSL), and search over it with grammatical evolution. Written in the language, the published decoders show their parameters in plain view, allowing us to re-parameterise BP+OSD (ordered statistics decoding) and BP+LSD (localized statistics decoding) decoders with damping, before any search, making each 17.1--41.0$\\times$ faster at a higher error rate, and BP+OSD-0 about 103 faster than the ldpc package's version tuned on the [[72,12,6]] bivariate-bicycle code. Evolution over the language finds decoders that improve the time-error front. One makes 23% fewer logical errors than BP+OSD-0 with damping at 0.64$\\times$ its time, and decoders evolved from random code are more accurate than ldpc's tuned BP+OSD-0 at 1/31 of its time or less. Frozen at one operating point, the two fastest evolved decoders generalize well across noise levels, code sizes and round counts, staying at the time-error front. Ultimately, we demonstrate that capturing expert knowledge within a DSL creates a powerful intermediate layer---one that effectively bridges human intuition and machine-driven optimization to unlock highly efficient quantum error correction.",
     "arxiv_id": "2611.25880",
     "arxiv_version": "v1",
@@ -2453,64 +2570,6 @@
       "relevance:maybe"
     ],
     "title": "High-Girth Regular Quantum LDPC Codes from Square-Base Hypergraph Products via CPM Lifts",
-    "updated_date": "2026-09-11"
-  },
-  {
-    "abstract": "We construct a quantum low-density parity-check code family from a length-$512$ Calderbank--Shor--Steane base matrix pair. The base pair is permutation-equivalent to the known SPC(3) product CSS code, and the present affine-coset description gives a direct proof that both Tanner graphs are $(3,8)$-regular with girth $8$. The base code has parameters $[[512,174,8]]$. We then apply circulant permutation matrix (CPM) lifts. The main decoding experiment uses the CPM-lifted code with lift factor $P=32$, which has parameters $[[16384,4142,18\\le d\\le32]]$, under the code-capacity depolarizing model. Complete enumeration excludes nontrivial logical representatives of weight at most $16$ on both sides, giving $d_X,d_Z\\ge18$. Explicit weight-$32$ non-stabilizer logical representatives give the upper bounds $d_X,d_Z\\le32$. A belief-propagation decoder with post-processing achieved frame error rate about $10^{-8}$ at $p=0.085$; an independently observed logical residual of weight $40$ is consistent with the sharper structural bound.",
-    "arxiv_id": "2604.20838",
-    "arxiv_version": "v4",
-    "authors": [
-      "Koki Okada",
-      "Kenta Kasai"
-    ],
-    "categories": [
-      "quant-ph"
-    ],
-    "decoder": {
-      "algorithm_outline": [],
-      "complexity_claims": [],
-      "decoder_family": null,
-      "high_level_description": "Unknown / not specified from available text.",
-      "implementation_notes": [],
-      "key_ideas": [],
-      "name": null
-    },
-    "extraction_hash": "663296e8ec0103b4eb1ac5673bff188aa0f4951ac5a9c41858bce810ea51f6eb",
-    "last_processed_at": "2026-09-21T18:07:20.029757+00:00",
-    "links": {
-      "abs_url": "https://arxiv.org/abs/2604.20838v4",
-      "code_repo_urls": [],
-      "doi": null,
-      "pdf_url": "https://arxiv.org/pdf/2604.20838v4"
-    },
-    "missing_fields": [
-      "decoder.name",
-      "decoder.algorithm_outline",
-      "decoder.complexity_claims",
-      "performance_claims.thresholds",
-      "performance_claims.runtime_scaling_claims",
-      "simulations",
-      "links.code_repo_urls"
-    ],
-    "primary_category": "quant-ph",
-    "relevance": {
-      "confidence": 0.35,
-      "label": "maybe",
-      "matched_keywords": [
-        "decoder",
-        "decoding"
-      ],
-      "rationale": "Fallback extraction from abstract only (OpenAI key unavailable)."
-    },
-    "source_hash": "93389e32901f361699330ca361ef65afa469407a48dd6b32f1ff84bf86c1a5d1",
-    "submitted_date": "2026-04-22",
-    "tags": [
-      "decoder",
-      "decoding",
-      "quant-ph",
-      "relevance:maybe"
-    ],
-    "title": "High-Girth Regular Quantum LDPC Codes from Affine-Coset Structures",
     "updated_date": "2026-09-11"
   },
   {

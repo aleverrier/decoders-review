@@ -1,0 +1,31 @@
+{
+  "abstract": "With one syndrome readout inverted, small-set-flip (SSF) can turn two correctable data faults into a logical $X$ error. The data then pass every ideal $Z$ check, yet the misread check can remain lit in the decoder's final record. We bound this probability for one noisy extraction round followed by an ideal terminal data measurement. Compatible connected histories determine the global flip sequence, including ties and stopping. For regular $(3,4)$ and $(17,18)$ hypergraph products, the resulting expansion gives a uniform cost bound of $\\exp[O(\\sqrt n)]$ times polynomial factors at fixed positive data rate in the certified region. On 225 qubits at independent data and readout fault rates $(p,q)=(10^{-6},10^{-4})$, the silent-failure probability lies in $[3.240,3.274]\\cdot10^{-14}$, with over $98\\%$ from two data faults and one wrong readout. Our sector counts bound the risk per round retained by Lee et al.'s cluster score below $1.69\\cdot10^{-25}$. The SSF flag uses only the decoder's record of a flip and a nonzero final syndrome. On any binary CSS code, if each flip updates the record by its syndrome and strictly lowers the recorded weight, the flag catches every silent failure with a misrecorded input syndrome and data-error weight below the logical $X$ distance. Independent wire and check contributions give the exact joint law of final $X$ errors and readouts in our extraction model. On 225 qubits with variable--variable gates first at $(r_c,r_m)=(2\\cdot10^{-7},10^{-5})$, the flag cuts silent risk per retained round at least $257$-fold relative to keeping all rounds. Lee et al.'s additional BP+LSD pass retains more rounds at lower risk there (joint stratified coverage above $98.54\\%$).",
+  "arxiv_id": "2611.35502",
+  "arxiv_version": "v1",
+  "authors": [
+    "Vicenzo Scavino Alfaro"
+  ],
+  "categories": [
+    "quant-ph"
+  ],
+  "extraction_hash": "a000bbfd3bb457af8e4ab6accb5b017ef401dc3e7fa0619a35ecacf3ac52398f",
+  "last_processed_at": "2026-12-01T01:38:05.597793+00:00",
+  "links": {
+    "abs_url": "https://arxiv.org/abs/2611.35502v1",
+    "code_repo_urls": [],
+    "doi": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.35502v1"
+  },
+  "primary_category": "quant-ph",
+  "source_hash": "3a4197816b2a71bb228c542da0659327228fbca13eb2e579a08f9df293ab98df",
+  "submitted_date": "2026-11-26",
+  "tags": [
+    "decoder",
+    "hypergraph product",
+    "quant-ph",
+    "relevance:maybe",
+    "small-set-flip"
+  ],
+  "title": "Certified estimates of silent logical failure after one noisy round of small-set-flip decoding",
+  "updated_date": "2026-11-26"
+}
