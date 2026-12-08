@@ -1,0 +1,61 @@
+{
+  "abstract": "Stochastic low-density parity-check (LDPC) decoding has traditionally been developed as a low-complexity approximation of belief propagation (BP). We introduce flat tracking forecast memory (FTFM) for stochastic decoders, reversing that presumed relationship: a stochastic decoder with one-bit messages can substantially outperform BP in decoding quantum low-density parity-check (qLDPC) codes. We show that a tree-based tracking forecast memory (TFM) variable node, in its best arrangement, is equivalent to a single equality check between the current majority and the previous output, and therefore, the forest of trees can be replaced by one shared count. The collapse also enables a factorized forecast memory that learns from the check messages alone, separately from the channel prior, and keeps learning even during conflicts. In circuit-level quantum memory experiments on the rotated Surface, Gross, and Two-Gross codes, the proposed decoder reduces logical error rates relative to BP by up to four orders of magnitude and matches or surpasses Relay-BP. This performance is achieved through stochastic message passing alone, extending node-level parallelism to arbitrarily many independent decoding attempts. These results establish stochastic decoding as a new decoding paradigm for quantum error correction.",
+  "arxiv_id": "2612.06457",
+  "arxiv_version": "v1",
+  "authors": [
+    "Zhengyu Cai",
+    "Marvin Rübenacke",
+    "Warren J. Gross"
+  ],
+  "categories": [
+    "quant-ph",
+    "cs.IT"
+  ],
+  "decoder": {
+    "algorithm_outline": [],
+    "complexity_claims": [],
+    "decoder_family": null,
+    "high_level_description": "Unknown / not specified from available text.",
+    "implementation_notes": [],
+    "key_ideas": [],
+    "name": null
+  },
+  "links": {
+    "abs_url": "https://arxiv.org/abs/2612.06457v1",
+    "code_repo_urls": [],
+    "doi": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.06457v1"
+  },
+  "missing_fields": [
+    "decoder.name",
+    "decoder.algorithm_outline",
+    "decoder.complexity_claims",
+    "performance_claims.thresholds",
+    "performance_claims.runtime_scaling_claims",
+    "simulations",
+    "links.code_repo_urls"
+  ],
+  "performance_claims": {
+    "headline_claims": [],
+    "limitations_or_caveats": [
+      "Full paper text not analyzed; extraction limited to metadata/abstract."
+    ],
+    "runtime_scaling_claims": [],
+    "thresholds": []
+  },
+  "primary_category": "quant-ph",
+  "relevance": {
+    "confidence": 0.35,
+    "label": "maybe",
+    "matched_keywords": [
+      "decoder",
+      "decoding",
+      "belief propagation"
+    ],
+    "rationale": "Fallback extraction from abstract only (OpenAI key unavailable)."
+  },
+  "simulations": [],
+  "submitted_date": "2026-12-03",
+  "title": "Stochastic Decoding of Quantum LDPC Codes",
+  "updated_date": "2026-12-03"
+}

@@ -1,0 +1,36 @@
+{
+  "abstract": "Quantum low-density parity-check (QLDPC) codes reduce the overhead of fault tolerance, but their circuit-level noise models contain many faults that flip three or more detectors and cannot be decomposed, ruling out direct minimum-weight perfect matching (MWPM). However, state-of-the-art software implementations of MWPM decode the surface code up to hundreds of times faster than belief propagation (BP)-based decoders, motivating efforts to use MWPM for non-matchable codes. Here we introduce consensus matching, which repeatedly solves MWPM on overlapping graphlike regions and applies dual updates to their costs, so that the regions gradually agree on the faults they share. With Relay-BP as the fallback and optional BP stages, we benchmark it on a [[144, 12, 12]] bivariate bicycle code and a [[225, 9, 6]] hypergraph product code. Relative to Relay-BP alone, the largest reductions per benchmark are 4.0-9.1 times in mean and 6.4-6.8 times in 99.9th-percentile decoding time at equal logical error rate, and 1.7-3.0 times in logical error rate at equal mean decoding time. These gains arise because most shots finish before the fallback and, where the regions agree, consensus matching is more accurate than the fallback. Our work shows that matching can be the main stage of fast circuit-level decoders for QLDPC codes.",
+  "arxiv_id": "2612.01535",
+  "arxiv_version": "v2",
+  "authors": [
+    "Seok-Hyung Lee",
+    "Jonghyun Lee",
+    "Jinyoung Ha",
+    "Byungkyu Ahn"
+  ],
+  "categories": [
+    "quant-ph"
+  ],
+  "extraction_hash": "75f755ea399c7debfca7a0a492c85eb49b82ede156b178b144859f4e97a29255",
+  "last_processed_at": "2026-12-08T01:43:33.580940+00:00",
+  "links": {
+    "abs_url": "https://arxiv.org/abs/2612.01535v2",
+    "code_repo_urls": [],
+    "doi": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.01535v2"
+  },
+  "primary_category": "quant-ph",
+  "source_hash": "fdc8f93da062bc7583a05da339213f14ec17a2f5857bf1d53066af6dd1d6910e",
+  "submitted_date": "2026-12-01",
+  "tags": [
+    "belief propagation",
+    "decoder",
+    "decoding",
+    "hypergraph product",
+    "mwpm",
+    "quant-ph",
+    "relevance:maybe"
+  ],
+  "title": "Consensus matching decoder for quantum low-density parity-check codes under circuit-level noise",
+  "updated_date": "2026-12-02"
+}

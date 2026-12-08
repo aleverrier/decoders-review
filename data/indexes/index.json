@@ -1,5 +1,134 @@
 [
   {
+    "abstract": "Stochastic low-density parity-check (LDPC) decoding has traditionally been developed as a low-complexity approximation of belief propagation (BP). We introduce flat tracking forecast memory (FTFM) for stochastic decoders, reversing that presumed relationship: a stochastic decoder with one-bit messages can substantially outperform BP in decoding quantum low-density parity-check (qLDPC) codes. We show that a tree-based tracking forecast memory (TFM) variable node, in its best arrangement, is equivalent to a single equality check between the current majority and the previous output, and therefore, the forest of trees can be replaced by one shared count. The collapse also enables a factorized forecast memory that learns from the check messages alone, separately from the channel prior, and keeps learning even during conflicts. In circuit-level quantum memory experiments on the rotated Surface, Gross, and Two-Gross codes, the proposed decoder reduces logical error rates relative to BP by up to four orders of magnitude and matches or surpasses Relay-BP. This performance is achieved through stochastic message passing alone, extending node-level parallelism to arbitrarily many independent decoding attempts. These results establish stochastic decoding as a new decoding paradigm for quantum error correction.",
+    "arxiv_id": "2612.06457",
+    "arxiv_version": "v1",
+    "authors": [
+      "Zhengyu Cai",
+      "Marvin Rübenacke",
+      "Warren J. Gross"
+    ],
+    "categories": [
+      "quant-ph",
+      "cs.IT"
+    ],
+    "decoder": {
+      "algorithm_outline": [],
+      "complexity_claims": [],
+      "decoder_family": null,
+      "high_level_description": "Unknown / not specified from available text.",
+      "implementation_notes": [],
+      "key_ideas": [],
+      "name": null
+    },
+    "extraction_hash": "1e5c657cc59aee987948cfd2251b02a4a6dd73ecc9b3f7a2c2b0859692f59706",
+    "last_processed_at": "2026-12-08T01:43:33.577867+00:00",
+    "links": {
+      "abs_url": "https://arxiv.org/abs/2612.06457v1",
+      "code_repo_urls": [],
+      "doi": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.06457v1"
+    },
+    "missing_fields": [
+      "decoder.name",
+      "decoder.algorithm_outline",
+      "decoder.complexity_claims",
+      "performance_claims.thresholds",
+      "performance_claims.runtime_scaling_claims",
+      "simulations",
+      "links.code_repo_urls"
+    ],
+    "primary_category": "quant-ph",
+    "relevance": {
+      "confidence": 0.35,
+      "label": "maybe",
+      "matched_keywords": [
+        "decoder",
+        "decoding",
+        "belief propagation"
+      ],
+      "rationale": "Fallback extraction from abstract only (OpenAI key unavailable)."
+    },
+    "source_hash": "2fc5126f66ca81e820f7af9bbaf723416f1a5b3e6118d1e6b54a6e00cd8865b9",
+    "submitted_date": "2026-12-03",
+    "tags": [
+      "belief propagation",
+      "cs.IT",
+      "decoder",
+      "decoding",
+      "quant-ph",
+      "relevance:maybe"
+    ],
+    "title": "Stochastic Decoding of Quantum LDPC Codes",
+    "updated_date": "2026-12-03"
+  },
+  {
+    "abstract": "Quantum low-density parity-check (QLDPC) codes reduce the overhead of fault tolerance, but their circuit-level noise models contain many faults that flip three or more detectors and cannot be decomposed, ruling out direct minimum-weight perfect matching (MWPM). However, state-of-the-art software implementations of MWPM decode the surface code up to hundreds of times faster than belief propagation (BP)-based decoders, motivating efforts to use MWPM for non-matchable codes. Here we introduce consensus matching, which repeatedly solves MWPM on overlapping graphlike regions and applies dual updates to their costs, so that the regions gradually agree on the faults they share. With Relay-BP as the fallback and optional BP stages, we benchmark it on a [[144, 12, 12]] bivariate bicycle code and a [[225, 9, 6]] hypergraph product code. Relative to Relay-BP alone, the largest reductions per benchmark are 4.0-9.1 times in mean and 6.4-6.8 times in 99.9th-percentile decoding time at equal logical error rate, and 1.7-3.0 times in logical error rate at equal mean decoding time. These gains arise because most shots finish before the fallback and, where the regions agree, consensus matching is more accurate than the fallback. Our work shows that matching can be the main stage of fast circuit-level decoders for QLDPC codes.",
+    "arxiv_id": "2612.01535",
+    "arxiv_version": "v2",
+    "authors": [
+      "Seok-Hyung Lee",
+      "Jonghyun Lee",
+      "Jinyoung Ha",
+      "Byungkyu Ahn"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "decoder": {
+      "algorithm_outline": [],
+      "complexity_claims": [],
+      "decoder_family": null,
+      "high_level_description": "Unknown / not specified from available text.",
+      "implementation_notes": [],
+      "key_ideas": [],
+      "name": null
+    },
+    "extraction_hash": "75f755ea399c7debfca7a0a492c85eb49b82ede156b178b144859f4e97a29255",
+    "last_processed_at": "2026-12-08T01:43:33.580940+00:00",
+    "links": {
+      "abs_url": "https://arxiv.org/abs/2612.01535v2",
+      "code_repo_urls": [],
+      "doi": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.01535v2"
+    },
+    "missing_fields": [
+      "decoder.name",
+      "decoder.algorithm_outline",
+      "decoder.complexity_claims",
+      "performance_claims.thresholds",
+      "performance_claims.runtime_scaling_claims",
+      "simulations",
+      "links.code_repo_urls"
+    ],
+    "primary_category": "quant-ph",
+    "relevance": {
+      "confidence": 0.35,
+      "label": "maybe",
+      "matched_keywords": [
+        "decoder",
+        "decoding",
+        "belief propagation",
+        "mwpm",
+        "hypergraph product"
+      ],
+      "rationale": "Fallback extraction from abstract only (OpenAI key unavailable)."
+    },
+    "source_hash": "fdc8f93da062bc7583a05da339213f14ec17a2f5857bf1d53066af6dd1d6910e",
+    "submitted_date": "2026-12-01",
+    "tags": [
+      "belief propagation",
+      "decoder",
+      "decoding",
+      "hypergraph product",
+      "mwpm",
+      "quant-ph",
+      "relevance:maybe"
+    ],
+    "title": "Consensus matching decoder for quantum low-density parity-check codes under circuit-level noise",
+    "updated_date": "2026-12-02"
+  },
+  {
     "abstract": "We construct a quantum low-density parity-check code family from a length-$512$ Calderbank--Shor--Steane base matrix pair. The base pair is permutation-equivalent to the known SPC(3) product CSS code, and the present affine-coset description gives a direct proof that both Tanner graphs are $(3,8)$-regular with girth $8$. The base code has parameters $[[512,174,8]]$. We then apply circulant permutation matrix (CPM) lifts. The main decoding experiment uses the CPM-lifted code with lift factor $P=32$, which has parameters $[[16384,4142,32]]$, under the code-capacity depolarizing model. A computer-assisted exhaustive search excludes nontrivial logical representatives of weight below $32$ on both sides. Together with explicit weight-$32$ non-stabilizer logical representatives, this establishes $d_X=d_Z=32$ for the fixed experimental code. A belief-propagation decoder with post-processing achieved frame error rate about $10^{-8}$ at $p=0.085$; an independently observed logical residual had weight $40$.",
     "arxiv_id": "2604.20838",
     "arxiv_version": "v5",
